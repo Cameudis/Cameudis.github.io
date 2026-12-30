@@ -9,7 +9,7 @@
     "search:index": "pagefind --site docs --exclude-selectors \".language-mermaid\""
   },
   "devDependencies": {
-    "jsdom": "26.1.0",
+    "jsdom": "27.4.0",
     "mermaid": "12.4.0",
     "pagefind": "1.5.2"
   }
