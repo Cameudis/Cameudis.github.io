@@ -19,14 +19,14 @@ plugins:
 
 # Bump when changing a cacheable site asset referenced with this version.
 asset_versions:
-  footer: "20260715-3"
+  footer: "20261230-sky"
   github_repo: "20260716-lazy-load"
   hover_notes: "20260810-1"
   link_preview: "20260716-local-metadata-3"
-  main_css: "20261001-table-style"
+  main_css: "20261230-sky"
   mermaid: "12.4.0-1"
-  post: "20260801-external-tabs"
-  theme: "20260717-theme-label"
+  post: "20261230-reading"
+  theme: "20261230-sky"
 
 # Build output for GitHub Pages (deployed from ./docs on the gh-pages branch)
 destination: ./docs
@@ -59,4 +59,3 @@ valine:
 third_party:
   valine_url: "https://unpkg.com/valine@1.5.3/dist/Valine.min.js"
   mathjax_url: "https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"
-  visitor_map_url: "https://mapmyvisitors.com/map.js?d=VEk4VYKnI9sCCEXCgdKor_rhcYKrCEm6C9mIRceo1og&cl=ffffff&w=a"

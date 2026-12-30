@@ -7,19 +7,27 @@ layout: default
   <h1 class="page-heading">{{ page.title }}</h1>
   {%- endif -%}
 
-  {{ content }}
+  <div class="home-profile">
+    <div class="profile-art">
+      {% include rail-art.html %}
+    </div>
+    {{ content }}
+  </div>
 
   {%- if site.posts.size > 0 -%}
   <div class="post-list-container">
-    <h2 class="post-list-heading">[ {{ page.list_title | default: "ARCHIVE" }} ]</h2>
+    <h2 class="post-list-heading">
+      <span class="archive-label">{{ page.list_title | default: "ARCHIVE" }}</span>
+      <span class="archive-count">{{ site.posts.size }}</span>
+    </h2>
     <ul class="post-list">
       {%- for post in site.posts -%}
       <li class="post-item">
         <div class="post-meta-top">
           {%- assign date_format = site.minima.date_format | default: "%Y-%m-%d" -%}
-          <span class="post-date">{{ post.date | date: date_format }}</span>
+          <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: date_format }}</time>
           {%- if post.tags.size > 0 %}
-          <span class="post-tags">:: {{ post.tags | join: ' ' | prepend: '#' | replace: ' ', ' #' }}</span>
+          <span class="post-tags">{{ post.tags | join: ' ' | prepend: '#' | replace: ' ', ' #' }}</span>
           {%- endif %}
         </div>
         <h3 class="post-item-title">
@@ -36,11 +44,5 @@ layout: default
       {%- endfor -%}
     </ul>
   </div>
-
-  <p class="rss-subscribe">
-    <span class="cursor" aria-hidden="true">_</span>
-    <span>subscribe</span>
-    <a href="{{ "/feed.xml" | relative_url }}">RSS_FEED</a>
-  </p>
   {%- endif -%}
 </div>

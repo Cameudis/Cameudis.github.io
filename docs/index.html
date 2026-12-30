@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head>
+<html data-theme="light" lang="zh-CN"><head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
@@ -9,15 +9,12 @@
   <link rel="shortcut icon" href="/images/favicon.ico">
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="preload" href="/assets/fonts/fusion-pixel-10px-ui.woff2?v=98ac736232a0"
+  <link rel="preload" href="/assets/fonts/fusion-pixel-10px-ui.woff2?v=9dc4b37e197d"
     as="font" type="font/woff2" crossorigin>
   <script>
     (function() {
       var savedTheme = localStorage.getItem('user-color-scheme');
-      var validThemes = ['dark', 'light', 'blue-white'];
-      var theme = validThemes.indexOf(savedTheme) !== -1
-        ? savedTheme
-        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      var theme = ['dark', 'light', 'blue-white'].includes(savedTheme) ? savedTheme : 'light';
       document.documentElement.setAttribute('data-theme', theme);
     })();
   </script><!-- Begin Jekyll SEO tag v2.9.0 -->
@@ -37,9 +34,11 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Y² (aka.cameudis)"},"description":"计算机、安全和其他","headline":"Y²的博客","name":"Y²的博客","url":"https://www.cameudis.com/"}</script>
 <!-- End Jekyll SEO tag -->
-<link rel="stylesheet" href="/assets/main.css?v=20261001-table-style"><link type="application/atom+xml" rel="alternate" href="https://www.cameudis.com/feed.xml" title="Y²的博客" /><script src="/assets/js/theme.js?v=20260717-theme-label" defer></script>
+<link rel="stylesheet" href="/assets/main.css?v=20261230-sky"><link type="application/atom+xml" rel="alternate" href="https://www.cameudis.com/feed.xml" title="Y²的博客" /><script src="/assets/js/theme.js?v=20261230-sky" defer></script>
 </head>
-<body class="layout-home"><header class="site-header" role="banner">
+<body class="layout-home" id="top">
+
+  <div class="reading-grid"><header class="site-header" role="banner">
   <div class="wrapper"><div class="header-content">
       <div class="header-content-left">
         <a class="site-title" rel="author" href="/">Y²的博客</a>
@@ -135,248 +134,261 @@
 
 <script src="/assets/js/search.js" defer></script>
 <main class="page-content" aria-label="Content">
-    <div class="wrapper">
-      <div class="home"><script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+      <div class="wrapper">
+        <div class="home"><div class="home-profile">
+    <div class="profile-art">
+      <div class="rail-print">
+  <button class="room-open" type="button" aria-label="放大插画《今天还很长》" aria-haspopup="dialog" aria-controls="room-dialog">
+    <span class="room-scene">
+      <svg class="room-stars" viewBox="0 0 85 30" aria-hidden="true"><g fill="currentColor">
+  <path d="M3 20 19 10 33 10 49 12 57 26 78 23 81 5 49 12" fill="none" stroke="currentColor" stroke-width=".65" opacity=".38"/>
+  <circle cx="3" cy="20" r="2"/>
+  <circle cx="19" cy="10" r="1.8"/>
+  <circle cx="33" cy="10" r="1.6"/>
+  <circle cx="49" cy="12" r="1.4"/>
+  <circle cx="57" cy="26" r="1.85"/>
+  <circle cx="78" cy="23" r="1.8"/>
+  <circle cx="81" cy="5" r="2.2"/>
+</g>
+</svg>
+    </span>
+  </button>
+  <dialog id="room-dialog" aria-label="今天还很长">
+    <button type="button" aria-label="关闭插画" autofocus>
+      <span class="room-scene">
+      <svg class="room-stars" viewBox="0 0 85 30" aria-hidden="true"><g fill="currentColor">
+  <path d="M3 20 19 10 33 10 49 12 57 26 78 23 81 5 49 12" fill="none" stroke="currentColor" stroke-width=".65" opacity=".38"/>
+  <circle cx="3" cy="20" r="2"/>
+  <circle cx="19" cy="10" r="1.8"/>
+  <circle cx="33" cy="10" r="1.6"/>
+  <circle cx="49" cy="12" r="1.4"/>
+  <circle cx="57" cy="26" r="1.85"/>
+  <circle cx="78" cy="23" r="1.8"/>
+  <circle cx="81" cy="5" r="2.2"/>
+</g>
+</svg>
+    </span>
+      <span class="room-close" aria-hidden="true">×</span>
+    </button>
+  </dialog>
+</div>
 
-<p class="home-intro">
-欢迎来到 <b>Y²</b> (a.k.a <b>cameudis</b>) 的博客！我是一个<span id="im"></span>
+    </div>
+    <p class="home-intro">
+欢迎来到 <b>Y²</b> (a.k.a <b>cameudis</b>) 的博客！<span class="home-role">我是一个<span id="im">计算机爱好者。</span></span>
 <br />
-你可以在这里找到一些随机主题的技术相关或不相关文章，100% 人类生成。欢迎留言 （&lt;ゝω・）☆&gt;
+你可以在这里找到一些随机主题的技术相关或不相关文章，<span class="home-phrase">100% 人类生成。</span><span class="home-phrase">欢迎留言 （&lt;ゝω・）☆&gt;</span>
 </p>
 
 <!-- P.S. 本站基于 Jekyll 和 Github Pages 搭建，使用 Valine 作为评论系统。 -->
 
 <script>
-  // Typed.js 初始化
-  var typed = new Typed('#im', {
-    strings: [
-        '计算机爱好者。',
-        '苦逼研究生。',
-        '鼓手。',
-        '一个一个。',
-    ],
-    typeSpeed: 60,
-    backSpeed: 50,
-    backDelay: 2500,
-    loop: true,
-  });
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const intro = document.querySelector('#im');
+    const roles = [intro.textContent, '苦逼研究生。', '鼓手。', '一个一个。'];
+    let index = 0;
+    let deleting = true;
+    function typeRole() {
+      const length = intro.textContent.length + (deleting ? -1 : 1);
+      intro.textContent = roles[index].slice(0, length);
+      if (length === 0) {
+        index = (index + 1) % roles.length;
+        deleting = false;
+      } else if (length === roles[index].length) {
+        deleting = true;
+        setTimeout(typeRole, 2500);
+        return;
+      }
+      setTimeout(typeRole, deleting ? 50 : 60);
+    }
+    setTimeout(typeRole, 2500);
+  }
 </script>
 
-<div class="post-list-container">
-    <h2 class="post-list-heading">[ ARCHIVE ]</h2>
+
+  </div><div class="post-list-container">
+    <h2 class="post-list-heading">
+      <span class="archive-label">ARCHIVE</span>
+      <span class="archive-count">19</span>
+    </h2>
     <ul class="post-list"><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2026-07-12</span>
-          <span class="post-tags">:: #switch</span>
-        </div>
-        <h3 class="post-item-title">
-          <a class="post-link" href="/2026/07/12/%E5%86%99%E4%B8%80%E4%B8%AAswitch%E9%98%B2%E6%99%95%E5%8A%A8%E7%97%87%E6%8F%92%E4%BB%B6-1.html">
-            写一个switch防晕动症插件 #1
-          </a>
-        </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2026-06-17</span>
-          <span class="post-tags">:: #杂记</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2026-06-17T00:00:00+08:00">2026-06-17</time>
+          <span class="post-tags">#杂记</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2026/06/17/%E6%88%91%E6%81%A8ai%E5%86%99%E4%BD%9C.html">
             我恨 AI 写作
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2026-05-26</span>
-          <span class="post-tags">:: #pwn</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2026-05-26T00:00:00+08:00">2026-05-26</time>
+          <span class="post-tags">#pwn</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2026/05/26/CTF-Dot.html">
             CTF 的句点
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2026-02-08</span>
-          <span class="post-tags">:: #vmware #parser</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2026-02-08T00:00:00+08:00">2026-02-08</time>
+          <span class="post-tags">#vmware #parser</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2026/02/08/VMware-1.html">
             协议的原罪：VMware 虚拟机逃逸漏洞分析（CVE-2023-20869+20870）
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2025-11-11</span>
-          <span class="post-tags">:: #pwn #qemu</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2025-11-11T00:00:00+08:00">2025-11-11</time>
+          <span class="post-tags">#pwn #qemu</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2025/11/11/QWB-Qual-2025-babybus.html">
             强网杯线上赛 2025 babybus
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2025-10-11</span>
-          <span class="post-tags">:: #pwn #kernel</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2025-10-11T00:00:00+08:00">2025-10-11</time>
+          <span class="post-tags">#pwn #kernel</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2025/10/11/MidnightSunFinal-2025-Flop.html">
             Midnight Sun CTF 2025 Final - flop
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2025-09-28</span>
-          <span class="post-tags">:: #kernel</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2025-09-28T00:00:00+08:00">2025-09-28</time>
+          <span class="post-tags">#kernel</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2025/09/28/Kernel-0.html">
             Kernel: 环境配置
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2025-04-11</span>
-          <span class="post-tags">:: #pwn #parser</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2025-04-11T00:00:00+08:00">2025-04-11</time>
+          <span class="post-tags">#pwn #parser</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2025/04/11/SJTUCTF-2025.html">
             SJTU CTF 2025 PWN Writeup
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2025-01-20</span>
-          <span class="post-tags">:: #pwn</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2025-01-20T00:00:00+08:00">2025-01-20</time>
+          <span class="post-tags">#pwn</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2025/01/20/XHLJ-2025.html">
             西湖论剑 2025 PWN Writeup
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2025-01-06</span>
-          <span class="post-tags">:: #riscv #kernel #arch</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2025-01-06T00:00:00+08:00">2025-01-06</time>
+          <span class="post-tags">#riscv #kernel #arch</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2025/01/06/GhostWrite-2.html">
             GhostWrite #2: 漏洞利用代码分析
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2024-12-10</span>
-          <span class="post-tags">:: #杂记</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2024-12-10T23:00:00+08:00">2024-12-10</time>
+          <span class="post-tags">#杂记</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2024/12/10/Lies_Damned_Lies_And_Journalism.html">
             Lies, Damned lies, and Journalism
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2024-09-16</span>
-          <span class="post-tags">:: #riscv #kernel #arch</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2024-09-16T06:04:24+08:00">2024-09-16</time>
+          <span class="post-tags">#riscv #kernel #arch</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2024/09/16/GhostWrite-1.html">
             GhostWrite #1: 漏洞利用思路介绍
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2024-07-24</span>
-          <span class="post-tags">:: #pwn</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2024-07-24T07:50:11+08:00">2024-07-24</time>
+          <span class="post-tags">#pwn</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2024/07/24/CISCN-Final-2024.html">
             CISCN Final 2024
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2024-04-18</span>
-          <span class="post-tags">:: #pwn #heap</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2024-04-18T21:22:03+08:00">2024-04-18</time>
+          <span class="post-tags">#pwn #heap</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2024/04/18/BlackHatMEA2023-House-of-Minho.html">
             BlackHatMEA 2023 House of Minho
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2024-02-19</span>
-          <span class="post-tags">:: #pwn #qemu</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2024-02-19T05:23:25+08:00">2024-02-19</time>
+          <span class="post-tags">#pwn #qemu</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2024/02/19/VNCTF2024-escape-langlang-mountain2.html">
             VNCTF 2024 escape_langlang_mountain2
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2023-11-29</span>
-          <span class="post-tags">:: #pwn #riscv #kernel</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2023-11-29T09:58:33+08:00">2023-11-29</time>
+          <span class="post-tags">#pwn #riscv #kernel</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2023/11/29/HITCTF2023-xv6-Trusted.html">
             HITCTF 2023 xv6-Trusted
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2023-05-04</span>
-          <span class="post-tags">:: #pwn #rop</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2023-05-04T15:55:01+08:00">2023-05-04</time>
+          <span class="post-tags">#pwn #rop</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2023/05/04/TAMUctf-2023-Pwnme-linked-ROP-chain.html">
             TAMUctf 2023 Pwnme - linked ROP chain
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2023-04-04</span>
-          <span class="post-tags">:: #pwn #loongarch #rop</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2023-04-04T21:19:34+08:00">2023-04-04</time>
+          <span class="post-tags">#pwn #loongarch #rop</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2023/04/04/Bing-Chilling.html">
             UTCTF 2023 Bing Chilling
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2022-10-07</span>
-          <span class="post-tags">:: #电子技术</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2022-10-07T03:22:19+08:00">2022-10-07</time>
+          <span class="post-tags">#电子技术</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2022/10/07/%E7%AC%AC%E4%BA%8C%E6%AC%A1%E7%94%A8%E7%A4%BA%E6%B3%A2%E5%99%A8.html">
             使用示波器测量电子设备电磁信号
           </a>
         </h3></li><li class="post-item">
-        <div class="post-meta-top"><span class="post-date">2022-07-16</span>
-          <span class="post-tags">:: #博客</span>
+        <div class="post-meta-top"><time class="post-date" datetime="2022-07-16T04:26:53+08:00">2022-07-16</time>
+          <span class="post-tags">#博客</span>
         </div>
         <h3 class="post-item-title">
           <a class="post-link" href="/2022/07/16/Welcome.html">
             Welcome Page
           </a>
         </h3></li></ul>
-  </div>
+  </div></div>
 
-  <p class="rss-subscribe">
-    <span class="cursor" aria-hidden="true">_</span>
-    <span>subscribe</span>
-    <a href="/feed.xml">RSS_FEED</a>
-  </p></div>
-
-    </div>
-  </main><footer class="site-footer h-card">
-  <data class="u-url" href="/%20/"></data>
-  <div class="wrapper">
-    <div class="footer-header">
-      <h2 class="footer-heading">[ Y²的博客 ]</h2>
-      <p class="footer-status">STATUS: ONLINE / UPTIME: <span id="site-uptime">∞</span></p>
-    </div>
-
-    <div class="footer-layout">
-      <!-- Col 1: Contact -->
-      <div class="footer-col">
-        <div class="footer-title">CONTACT_INFO</div>
-        <div class="footer-content">
-          <p class="p-name">Y² (aka.cameudis)</p><a class="u-email" href="mailto:cameudis@gmail.com">cameudis@gmail.com</a></div>
       </div>
-
-      <!-- Col 2: Social Links -->
-      <div class="footer-col">
-        <div class="footer-title">SOCIAL_NETWORKS</div>
-        <div class="footer-content"><ul class="social-media-list"><li><a href="https://github.com/cameudis"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">cameudis</span></a></li><li><a href="https://twitter.com/cameudis"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">cameudis</span></a></li></ul></div>
-      </div>
-
-      <!-- Col 3: Visitor Map -->
-      <div class="footer-col">
-        <div class="footer-title">VISITOR_MAP</div>
-        <div class="footer-map-mini"
-          data-map-src="https://mapmyvisitors.com/map.js?d=VEk4VYKnI9sCCEXCgdKor_rhcYKrCEm6C9mIRceo1og&amp;cl=ffffff&amp;w=a"></div>
-      </div>
+    </main>
+  </div><footer class="site-footer h-card colophon" id="footer">
+  <div class="colophon-grid">
+    <a class="colophon-title u-url" href="/">Y²的博客</a>
+    <nav class="colophon-links" aria-label="联系与订阅">
+      <a class="u-email" href="mailto:cameudis@gmail.com">Email</a>
+      <a href="https://github.com/cameudis">GitHub</a>
+      <a href="https://twitter.com/cameudis">Twitter</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+    <div class="colophon-clock">UPTIME <span id="site-uptime">∞</span></div>
+    <div class="colophon-credit">
+      <span>&copy; 2026 <span class="p-name">cameudis</span></span>
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2026044721号-1</a>
     </div>
-
-    <div class="footer-bottom">
-      <p class="quiet-humor">/* Free and useless. */</p>
-      <div style="margin-bottom: 20px;">
-        <img src="https://blog-1308958542.cos.ap-shanghai.myqcloud.com/20251230224502598.gif" alt="badge" width="88"
-          height="31" loading="lazy" decoding="async">
-      </div>
-      <p>
-        &copy; 2026 Y² (aka.cameudis)<span aria-hidden="true"> · </span>
-        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2026044721号-1</a></p>
-    </div>
+    <a class="colophon-up" href="#top" aria-label="返回顶部" title="返回顶部">
+      <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true">
+        <path d="M8 14V3M3 8l5-5 5 5"/>
+      </svg>
+    </a>
   </div>
 </footer>
-<script src="/assets/js/footer.js?v=20260715-3" defer></script>
-</body>
+<script src="/assets/js/footer.js?v=20261230-sky" defer></script></body>
 
 </html>

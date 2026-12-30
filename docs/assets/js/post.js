@@ -4,7 +4,6 @@
  * Features:
  * - External links open in a new tab
  * - Table of Contents (TOC) Scroll-Spy (Refined)
- * - Diary-specific "Most Recent" functionality
  */
 
 const postScript = document.currentScript;
@@ -200,19 +199,21 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     const highlightToc = () => {
-      // Use a 100px offset from the top for activation
-      const scrollPos = window.scrollY + 120;
+      // A diary heading may have a positioned ancestor inside the post.
       let activeItem = null;
 
       // Find the most recent heading that has passed the scroll threshold
       for (let i = 0; i < contentHeadings.length; i++) {
-        if (contentHeadings[i].heading.offsetTop <= scrollPos) {
+        if (contentHeadings[i].heading.getBoundingClientRect().top <= 120) {
           activeItem = contentHeadings[i];
         } else {
           // Headings are sorted by position, so we can stop here
           break;
         }
       }
+
+      if ((activeItem?.link ?? null) === currentActiveLink) return;
+      currentActiveLink = activeItem?.link ?? null;
 
       // Update the active link and expand only its top-level section. On
       // narrower layouts CSS keeps all subsections visible.
@@ -230,7 +231,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
         // Keep the current item visible inside a long floating TOC without
         // moving the page itself.
-        if (activeItem.link !== currentActiveLink && window.innerWidth > 1399) {
+        if (['fixed', 'sticky'].includes(getComputedStyle(tocContainer).position)) {
           const tocRect = tocContainer.getBoundingClientRect();
           const linkRect = activeItem.link.getBoundingClientRect();
           if (linkRect.top < tocRect.top || linkRect.bottom > tocRect.bottom) {
@@ -240,8 +241,6 @@ document.addEventListener('DOMContentLoaded', () => {
             });
           }
         }
-
-        currentActiveLink = activeItem.link;
       }
     };
 
@@ -257,43 +256,8 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     }, { passive: true });
 
+    window.addEventListener('resize', highlightToc);
     // Initial highlight
     highlightToc();
-  }
-
-  // 4. Diary-specific Features
-  const isDiaryPage = window.location.pathname.includes('/diary/');
-
-  if (isDiaryPage && tocContainer) {
-    const tocList = tocContainer.querySelector('ul');
-    if (tocList) {
-      const allHeadings = document.querySelectorAll('.post-content h1, .post-content h2, .post-content h3');
-
-      if (allHeadings.length > 0) {
-        const latestHeading = allHeadings[allHeadings.length - 1];
-
-        const recentLi = document.createElement('li');
-        const recentLink = document.createElement('a');
-        recentLink.href = `#${latestHeading.id}`;
-        recentLink.textContent = '[ MOST_RECENT ]';
-        recentLink.className = 'diary-recent-link';
-        recentLink.style.fontWeight = 'bold';
-        recentLink.style.color = 'var(--brand-color, #5e81ac)';
-        recentLink.style.display = 'block';
-        recentLink.style.marginBottom = '10px';
-
-        recentLi.appendChild(recentLink);
-        tocList.insertBefore(recentLi, tocList.firstChild);
-
-        // Add active state to "Most Recent" if the last heading is active
-        window.addEventListener('scroll', () => {
-          if (latestHeading.offsetTop <= window.scrollY + 120) {
-            recentLink.classList.add('active');
-          } else {
-            recentLink.classList.remove('active');
-          }
-        }, { passive: true });
-      }
-    }
   }
 });

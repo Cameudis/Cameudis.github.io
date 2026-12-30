@@ -1,19 +1,14 @@
 friends:
-  - name: "Li Juanru (Liarod RomanGol)"
-    url: "https://www.lijuanru.com/"
-    # avatar: "https://www.lijuanru.com/files/head.png"
-    slogan: "导师，但HTTPS证书已过期"
-    
-  - name: "sh1kaku"
-    url: "https://sh1k4ku.github.io/"
-    avatar: "https://sh1k4ku.github.io/images/zed.jpg"
-    slogan: "0ops整天出去玩"
-    
   - name: "l0tus"
     url: "https://drlot.us"
     avatar: "https://drlot.us/img/avatar/avatar.jpg"
     slogan: "锯木头高手"
     
+  - name: "sh1kaku"
+    url: "https://sh1k4ku.github.io/"
+    avatar: "https://sh1k4ku.github.io/images/zed.jpg"
+    slogan: "0ops整天出去玩"
+
   - name: "Zihan Zhang (Ghost 1032)"
     url: "https://zhangzihan.com/"
     avatar: "https://zhangzihan.com/authors/admin/avatar_hudf36bf75024cb689a44aa559dab05e27_190615_270x270_fill_q75_lanczos_center.jpg"
@@ -38,6 +33,11 @@ friends:
     url: "https://nyxwh1sper.github.io/"
     avatar: "https://avatars.githubusercontent.com/u/118807099"
     slogan: "未解之谜：博客到底什么时候开张？"
+
+  - name: "Li Juanru (Liarod RomanGol)"
+    url: "https://www.lijuanru.com/"
+    slogan: "导师"
+    avatar: "https://www.lijuanru.com/files/head.png"
 
   - name: "h4urek"
     url: "https://x.com/h4urek"

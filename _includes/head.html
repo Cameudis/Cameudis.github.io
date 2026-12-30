@@ -13,10 +13,7 @@
   <script>
     (function() {
       var savedTheme = localStorage.getItem('user-color-scheme');
-      var validThemes = ['dark', 'light', 'blue-white'];
-      var theme = validThemes.indexOf(savedTheme) !== -1
-        ? savedTheme
-        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      var theme = ['dark', 'light', 'blue-white'].includes(savedTheme) ? savedTheme : 'light';
       document.documentElement.setAttribute('data-theme', theme);
     })();
   </script>

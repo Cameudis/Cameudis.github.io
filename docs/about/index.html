@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head>
+<html data-theme="light" lang="zh-CN"><head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
@@ -9,15 +9,12 @@
   <link rel="shortcut icon" href="/images/favicon.ico">
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="preload" href="/assets/fonts/fusion-pixel-10px-ui.woff2?v=98ac736232a0"
+  <link rel="preload" href="/assets/fonts/fusion-pixel-10px-ui.woff2?v=9dc4b37e197d"
     as="font" type="font/woff2" crossorigin>
   <script>
     (function() {
       var savedTheme = localStorage.getItem('user-color-scheme');
-      var validThemes = ['dark', 'light', 'blue-white'];
-      var theme = validThemes.indexOf(savedTheme) !== -1
-        ? savedTheme
-        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      var theme = ['dark', 'light', 'blue-white'].includes(savedTheme) ? savedTheme : 'light';
       document.documentElement.setAttribute('data-theme', theme);
     })();
   </script><!-- Begin Jekyll SEO tag v2.9.0 -->
@@ -37,9 +34,11 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","author":{"@type":"Person","name":"Y² (aka.cameudis)"},"description":"计算机、安全和其他","headline":"About","name":"Y²的博客","url":"https://www.cameudis.com/about/"}</script>
 <!-- End Jekyll SEO tag -->
-<link rel="stylesheet" href="/assets/main.css?v=20261001-table-style"><link type="application/atom+xml" rel="alternate" href="https://www.cameudis.com/feed.xml" title="Y²的博客" /><script src="/assets/js/theme.js?v=20260717-theme-label" defer></script>
+<link rel="stylesheet" href="/assets/main.css?v=20261230-sky"><link type="application/atom+xml" rel="alternate" href="https://www.cameudis.com/feed.xml" title="Y²的博客" /><script src="/assets/js/theme.js?v=20261230-sky" defer></script>
 </head>
-<body class="layout-page"><header class="site-header" role="banner">
+<body class="layout-page" id="top">
+
+  <div class="reading-grid"><header class="site-header" role="banner">
   <div class="wrapper"><div class="header-content">
       <div class="header-content-left">
         <a class="site-title" rel="author" href="/">Y²的博客</a>
@@ -115,7 +114,7 @@
             </svg>
           </span>
         </label>
-        <div class="trigger"><a class="page-link" href="/about/">About</a><a class="page-link" href="/diary/">Diary</a><a class="page-link" href="/links/">Links</a><a class="page-link" href="/readings/">Readings</a></div>
+        <div class="trigger"><a class="page-link" href="/about/" aria-current="page">About</a><a class="page-link" href="/diary/">Diary</a><a class="page-link" href="/links/">Links</a><a class="page-link" href="/readings/">Readings</a></div>
       </nav></div>
   </div>
 </header>
@@ -135,8 +134,8 @@
 
 <script src="/assets/js/search.js" defer></script>
 <main class="page-content" aria-label="Content">
-    <div class="wrapper">
-      <article class="post">
+      <div class="wrapper">
+        <article class="post">
 
   <header class="post-header">
     <h1 class="post-title">About</h1>
@@ -159,50 +158,29 @@
 
 </article>
 
-    </div>
-  </main><footer class="site-footer h-card">
-  <data class="u-url" href="/%20/"></data>
-  <div class="wrapper">
-    <div class="footer-header">
-      <h2 class="footer-heading">[ Y²的博客 ]</h2>
-      <p class="footer-status">STATUS: ONLINE / UPTIME: <span id="site-uptime">∞</span></p>
-    </div>
-
-    <div class="footer-layout">
-      <!-- Col 1: Contact -->
-      <div class="footer-col">
-        <div class="footer-title">CONTACT_INFO</div>
-        <div class="footer-content">
-          <p class="p-name">Y² (aka.cameudis)</p><a class="u-email" href="mailto:cameudis@gmail.com">cameudis@gmail.com</a></div>
       </div>
-
-      <!-- Col 2: Social Links -->
-      <div class="footer-col">
-        <div class="footer-title">SOCIAL_NETWORKS</div>
-        <div class="footer-content"><ul class="social-media-list"><li><a href="https://github.com/cameudis"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">cameudis</span></a></li><li><a href="https://twitter.com/cameudis"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">cameudis</span></a></li></ul></div>
-      </div>
-
-      <!-- Col 3: Visitor Map -->
-      <div class="footer-col">
-        <div class="footer-title">VISITOR_MAP</div>
-        <div class="footer-map-mini"
-          data-map-src="https://mapmyvisitors.com/map.js?d=VEk4VYKnI9sCCEXCgdKor_rhcYKrCEm6C9mIRceo1og&amp;cl=ffffff&amp;w=a"></div>
-      </div>
+    </main>
+  </div><footer class="site-footer h-card colophon" id="footer">
+  <div class="colophon-grid">
+    <a class="colophon-title u-url" href="/">Y²的博客</a>
+    <nav class="colophon-links" aria-label="联系与订阅">
+      <a class="u-email" href="mailto:cameudis@gmail.com">Email</a>
+      <a href="https://github.com/cameudis">GitHub</a>
+      <a href="https://twitter.com/cameudis">Twitter</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+    <div class="colophon-clock">UPTIME <span id="site-uptime">∞</span></div>
+    <div class="colophon-credit">
+      <span>&copy; 2026 <span class="p-name">cameudis</span></span>
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2026044721号-1</a>
     </div>
-
-    <div class="footer-bottom">
-      <p class="quiet-humor">/* Free and useless. */</p>
-      <div style="margin-bottom: 20px;">
-        <img src="https://blog-1308958542.cos.ap-shanghai.myqcloud.com/20251230224502598.gif" alt="badge" width="88"
-          height="31" loading="lazy" decoding="async">
-      </div>
-      <p>
-        &copy; 2026 Y² (aka.cameudis)<span aria-hidden="true"> · </span>
-        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2026044721号-1</a></p>
-    </div>
+    <a class="colophon-up" href="#top" aria-label="返回顶部" title="返回顶部">
+      <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true">
+        <path d="M8 14V3M3 8l5-5 5 5"/>
+      </svg>
+    </a>
   </div>
 </footer>
-<script src="/assets/js/footer.js?v=20260715-3" defer></script>
-<script src="/assets/js/hover-notes.js?v=20260810-1" defer></script></body>
+<script src="/assets/js/footer.js?v=20261230-sky" defer></script><script src="/assets/js/hover-notes.js?v=20260810-1" defer></script></body>
 
 </html>

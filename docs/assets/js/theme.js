@@ -14,7 +14,7 @@
   }
   
   function applyTheme(theme) {
-    const selectedTheme = THEMES.includes(theme) ? theme : 'dark';
+    const selectedTheme = THEMES.includes(theme) ? theme : 'light';
     const previousTheme = document.documentElement.getAttribute('data-theme');
     document.documentElement.setAttribute('data-theme', selectedTheme);
     themeOptions.forEach((option) => {
@@ -30,14 +30,13 @@
     }
   }
 
-  // Get initial theme
-  let savedTheme = localStorage.getItem(STORAGE_KEY);
-  if (!savedTheme) {
-    savedTheme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
-  }
+  applyTheme(document.documentElement.dataset.theme);
 
-  // Initial apply (already handled in head to prevent FOUC, but ensuring compatibility)
-  applyTheme(savedTheme);
+  const room = document.getElementById('room-dialog');
+  if (room) {
+    document.querySelector('.room-open').addEventListener('click', () => room.showModal());
+    room.addEventListener('click', () => room.close());
+  }
 
   if (themeTrigger && themeMenu) {
     themeTrigger.addEventListener('click', () => {

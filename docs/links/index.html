@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN"><head>
+<html data-theme="light" lang="zh-CN"><head>
   <meta charset="utf-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
@@ -9,15 +9,12 @@
   <link rel="shortcut icon" href="/images/favicon.ico">
 
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="preload" href="/assets/fonts/fusion-pixel-10px-ui.woff2?v=98ac736232a0"
+  <link rel="preload" href="/assets/fonts/fusion-pixel-10px-ui.woff2?v=9dc4b37e197d"
     as="font" type="font/woff2" crossorigin>
   <script>
     (function() {
       var savedTheme = localStorage.getItem('user-color-scheme');
-      var validThemes = ['dark', 'light', 'blue-white'];
-      var theme = validThemes.indexOf(savedTheme) !== -1
-        ? savedTheme
-        : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+      var theme = ['dark', 'light', 'blue-white'].includes(savedTheme) ? savedTheme : 'light';
       document.documentElement.setAttribute('data-theme', theme);
     })();
   </script><!-- Begin Jekyll SEO tag v2.9.0 -->
@@ -37,9 +34,11 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","author":{"@type":"Person","name":"Y² (aka.cameudis)"},"description":"计算机、安全和其他","headline":"Links","url":"https://www.cameudis.com/links/"}</script>
 <!-- End Jekyll SEO tag -->
-<link rel="stylesheet" href="/assets/main.css?v=friends-v3-font-roles"><link type="application/atom+xml" rel="alternate" href="https://www.cameudis.com/feed.xml" title="Y²的博客" /><script src="/assets/js/theme.js?v=20260717-theme-label" defer></script>
+<link rel="stylesheet" href="/assets/main.css?v=friends-v10-sky"><link type="application/atom+xml" rel="alternate" href="https://www.cameudis.com/feed.xml" title="Y²的博客" /><script src="/assets/js/theme.js?v=20261230-sky" defer></script>
 </head>
-<body class="layout-page"><header class="site-header" role="banner">
+<body class="layout-page" id="top">
+
+  <div class="reading-grid"><header class="site-header" role="banner">
   <div class="wrapper"><div class="header-content">
       <div class="header-content-left">
         <a class="site-title" rel="author" href="/">Y²的博客</a>
@@ -115,7 +114,7 @@
             </svg>
           </span>
         </label>
-        <div class="trigger"><a class="page-link" href="/about/">About</a><a class="page-link" href="/diary/">Diary</a><a class="page-link" href="/links/">Links</a><a class="page-link" href="/readings/">Readings</a></div>
+        <div class="trigger"><a class="page-link" href="/about/">About</a><a class="page-link" href="/diary/">Diary</a><a class="page-link" href="/links/" aria-current="page">Links</a><a class="page-link" href="/readings/">Readings</a></div>
       </nav></div>
   </div>
 </header>
@@ -135,8 +134,8 @@
 
 <script src="/assets/js/search.js" defer></script>
 <main class="page-content" aria-label="Content">
-    <div class="wrapper">
-      <article class="post">
+      <div class="wrapper">
+        <article class="post">
 
   <header class="post-header">
     <h1 class="post-title">Links</h1>
@@ -145,380 +144,270 @@
   <div class="post-content">
     <section class="friends-section">
   <div class="friends-grid">
-    
-      <div class="friend-card">
-        <a href="https://www.lijuanru.com/" target="_blank" rel="noopener noreferrer">
-          <div class="friend-avatar">
-            
-              <div class="default-avatar">L</div>
-            
-          </div>
-          <div class="friend-info">
-            <h3>Li Juanru (Liarod RomanGol)</h3>
-            
-              <p class="friend-slogan">导师，但HTTPS证书已过期</p>
-            
-          </div>
-        </a>
-      </div>
-    
-      <div class="friend-card">
-        <a href="https://sh1k4ku.github.io/" target="_blank" rel="noopener noreferrer">
-          <div class="friend-avatar">
-            
-              <img src="https://sh1k4ku.github.io/images/zed.jpg" alt="sh1kaku" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
-              <div class="default-avatar" hidden="">s</div>
-            
-          </div>
-          <div class="friend-info">
-            <h3>sh1kaku</h3>
-            
-              <p class="friend-slogan">0ops整天出去玩</p>
-            
-          </div>
-        </a>
-      </div>
-    
       <div class="friend-card">
         <a href="https://drlot.us" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://drlot.us/img/avatar/avatar.jpg" alt="l0tus" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">l</div>
-            
           </div>
           <div class="friend-info">
             <h3>l0tus</h3>
-            
               <p class="friend-slogan">锯木头高手</p>
-            
           </div>
         </a>
       </div>
-    
+      <div class="friend-card">
+        <a href="https://sh1k4ku.github.io/" target="_blank" rel="noopener noreferrer">
+          <div class="friend-avatar">
+              <img src="https://sh1k4ku.github.io/images/zed.jpg" alt="sh1kaku" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
+              <div class="default-avatar" hidden="">s</div>
+          </div>
+          <div class="friend-info">
+            <h3>sh1kaku</h3>
+              <p class="friend-slogan">0ops整天出去玩</p>
+          </div>
+        </a>
+      </div>
       <div class="friend-card">
         <a href="https://zhangzihan.com/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://zhangzihan.com/authors/admin/avatar_hudf36bf75024cb689a44aa559dab05e27_190615_270x270_fill_q75_lanczos_center.jpg" alt="Zihan Zhang (Ghost 1032)" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">Z</div>
-            
           </div>
           <div class="friend-info">
             <h3>Zihan Zhang (Ghost 1032)</h3>
-            
               <p class="friend-slogan">有磁轴鼠标很了不起吗？</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://haveyoutall.github.io" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://haveyoutall.github.io/media/icons/icon.png" alt="Yituo He" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">Y</div>
-            
           </div>
           <div class="friend-info">
             <h3>Yituo He</h3>
-            
               <p class="friend-slogan">国内密码优化的巅峰👑</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://wanglizheng.com/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://wanglizheng.com/images/logo.png" alt="Lizheng Wang" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">L</div>
-            
           </div>
           <div class="friend-info">
             <h3>Lizheng Wang</h3>
-            
               <p class="friend-slogan">师兄，222大帅哥</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://nicholas-wei.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://nicholas-wei.github.io/img/avatar.png" alt="nich0las" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">n</div>
-            
           </div>
           <div class="friend-info">
             <h3>nich0las</h3>
-            
               <p class="friend-slogan">论文作者排名负一的传奇；我师傅</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://nyxwh1sper.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://avatars.githubusercontent.com/u/118807099" alt="wqhacker" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">w</div>
-            
           </div>
           <div class="friend-info">
             <h3>wqhacker</h3>
-            
               <p class="friend-slogan">未解之谜：博客到底什么时候开张？</p>
-            
           </div>
         </a>
       </div>
-    
+      <div class="friend-card">
+        <a href="https://www.lijuanru.com/" target="_blank" rel="noopener noreferrer">
+          <div class="friend-avatar">
+              <img src="https://www.lijuanru.com/files/head.png" alt="Li Juanru (Liarod RomanGol)" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
+              <div class="default-avatar" hidden="">L</div>
+          </div>
+          <div class="friend-info">
+            <h3>Li Juanru (Liarod RomanGol)</h3>
+              <p class="friend-slogan">导师</p>
+          </div>
+        </a>
+      </div>
       <div class="friend-card">
         <a href="https://x.com/h4urek" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://pbs.twimg.com/profile_images/1874488247512096768/yiOxycED_400x400.jpg" alt="h4urek" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">h</div>
-            
           </div>
           <div class="friend-info">
             <h3>h4urek</h3>
-            
               <p class="friend-slogan">懒得写博客说是，叫我把推特主页放上来</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://thenights1.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://upload-bbs.mihoyo.com/upload/2021/10/26/74359262/6c25b31a89526ae231affd2cd01b0199_5510541678105571893.jpg?x-oss-process=image/auto-orient,0/interlace,1/format,jpg" alt="Nevgiver" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">N</div>
-            
           </div>
           <div class="friend-info">
             <h3>Nevgiver</h3>
-            
               <p class="friend-slogan">华！为！</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://xuedugu.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://avatars.githubusercontent.com/u/113182164" alt="XueDuGu" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">X</div>
-            
           </div>
           <div class="friend-info">
             <h3>XueDuGu</h3>
-            
               <p class="friend-slogan">和头像反差较大</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://juryorca.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://juryorca.github.io/images/avatar.jpg" alt="py 超级无敌猫猫虫大王" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">p</div>
-            
           </div>
           <div class="friend-info">
             <h3>py 超级无敌猫猫虫大王</h3>
-            
               <p class="friend-slogan">请不要再给我发史了</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://lunaticquasimodo.top/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://lunaticquasimodo.top/uploads/Weixin_Image_20251127215810_517_1118_36aea2ec08.png" alt="Lunatic Quasimodo" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">L</div>
-            
           </div>
           <div class="friend-info">
             <h3>Lunatic Quasimodo</h3>
-            
               <p class="friend-slogan">很艺术的博客，具体为什么艺术请点击这个链接</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://gyrojibering.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://gyrojibering.github.io/avatar.jpeg" alt="GyroJ" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">G</div>
-            
           </div>
           <div class="friend-info">
             <h3>GyroJ</h3>
-            
               <p class="friend-slogan">在博客里放小游戏的天才</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://zenaxu.cn/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://zenaxu.cn/pic/photo.jpg" alt="M1aoo0bin" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">M</div>
-            
           </div>
           <div class="friend-info">
             <h3>M1aoo0bin</h3>
-            
               <p class="friend-slogan">友链界面灵感来源</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://www.nvme0n1p.dev/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://www.gravatar.com/avatar/27c24bc48abf694631bb15836511d135?s=100&amp;d=404" alt="溴化锂" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">溴</div>
-            
           </div>
           <div class="friend-info">
             <h3>溴化锂</h3>
-            
               <p class="friend-slogan">很好看的博客👍</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://loboq1ng.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://loboq1ng.github.io/img/Qing.jpg" alt="LoboQ1ng" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">L</div>
-            
           </div>
           <div class="friend-info">
             <h3>LoboQ1ng</h3>
-            
               <p class="friend-slogan">模糊测试领域大神，可惜有代沟</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://lunasakura.top" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://lunasakura.top/lunasakura.png" alt="LunaSakura" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">L</div>
-            
           </div>
           <div class="friend-info">
             <h3>LunaSakura</h3>
-            
               <p class="friend-slogan">复旦社团王</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://boreas618.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://boreas618.github.io/avatar.jpg" alt="Yi Sun" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">Y</div>
-            
           </div>
           <div class="friend-info">
             <h3>Yi Sun</h3>
-            
               <p class="friend-slogan">极其善于使用AI工具P图</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://blog.jingyijun.xyz/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://blog.jingyijun.xyz/img/avatar_hu_2b14d0aa6790ccea.jpg" alt="精益君" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">精</div>
-            
           </div>
           <div class="friend-info">
             <h3>精益君</h3>
-            
               <p class="friend-slogan">唱歌太好听了</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://fdutristin.github.io/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://fdutristin.github.io/images/fox.png" alt="FDU Tristin" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">F</div>
-            
           </div>
           <div class="friend-info">
             <h3>FDU Tristin</h3>
-            
               <p class="friend-slogan">唐泽</p>
-            
           </div>
         </a>
       </div>
-    
       <div class="friend-card">
         <a href="https://9anux.org/" target="_blank" rel="noopener noreferrer">
           <div class="friend-avatar">
-            
               <img src="https://9anux.org//images/favicon.jpg" alt="Qanux" loading="lazy" onerror="this.hidden = true; this.nextElementSibling.hidden = false;" />
               <div class="default-avatar" hidden="">Q</div>
-            
           </div>
           <div class="friend-info">
             <h3>Qanux</h3>
-            
               <p class="friend-slogan">PWN👴</p>
-            
           </div>
         </a>
       </div>
-    
   </div>
 
   <section class="friend-apply" aria-labelledby="friend-apply-title">
@@ -550,50 +439,29 @@
 
 </article>
 
-    </div>
-  </main><footer class="site-footer h-card">
-  <data class="u-url" href="/%20/"></data>
-  <div class="wrapper">
-    <div class="footer-header">
-      <h2 class="footer-heading">[ Y²的博客 ]</h2>
-      <p class="footer-status">STATUS: ONLINE / UPTIME: <span id="site-uptime">∞</span></p>
-    </div>
-
-    <div class="footer-layout">
-      <!-- Col 1: Contact -->
-      <div class="footer-col">
-        <div class="footer-title">CONTACT_INFO</div>
-        <div class="footer-content">
-          <p class="p-name">Y² (aka.cameudis)</p><a class="u-email" href="mailto:cameudis@gmail.com">cameudis@gmail.com</a></div>
       </div>
-
-      <!-- Col 2: Social Links -->
-      <div class="footer-col">
-        <div class="footer-title">SOCIAL_NETWORKS</div>
-        <div class="footer-content"><ul class="social-media-list"><li><a href="https://github.com/cameudis"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#github"></use></svg> <span class="username">cameudis</span></a></li><li><a href="https://twitter.com/cameudis"><svg class="svg-icon"><use xlink:href="/assets/minima-social-icons.svg#twitter"></use></svg> <span class="username">cameudis</span></a></li></ul></div>
-      </div>
-
-      <!-- Col 3: Visitor Map -->
-      <div class="footer-col">
-        <div class="footer-title">VISITOR_MAP</div>
-        <div class="footer-map-mini"
-          data-map-src="https://mapmyvisitors.com/map.js?d=VEk4VYKnI9sCCEXCgdKor_rhcYKrCEm6C9mIRceo1og&amp;cl=ffffff&amp;w=a"></div>
-      </div>
+    </main>
+  </div><footer class="site-footer h-card colophon" id="footer">
+  <div class="colophon-grid">
+    <a class="colophon-title u-url" href="/">Y²的博客</a>
+    <nav class="colophon-links" aria-label="联系与订阅">
+      <a class="u-email" href="mailto:cameudis@gmail.com">Email</a>
+      <a href="https://github.com/cameudis">GitHub</a>
+      <a href="https://twitter.com/cameudis">Twitter</a>
+      <a href="/feed.xml">RSS</a>
+    </nav>
+    <div class="colophon-clock">UPTIME <span id="site-uptime">∞</span></div>
+    <div class="colophon-credit">
+      <span>&copy; 2026 <span class="p-name">cameudis</span></span>
+      <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2026044721号-1</a>
     </div>
-
-    <div class="footer-bottom">
-      <p class="quiet-humor">/* Free and useless. */</p>
-      <div style="margin-bottom: 20px;">
-        <img src="https://blog-1308958542.cos.ap-shanghai.myqcloud.com/20251230224502598.gif" alt="badge" width="88"
-          height="31" loading="lazy" decoding="async">
-      </div>
-      <p>
-        &copy; 2026 Y² (aka.cameudis)<span aria-hidden="true"> · </span>
-        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2026044721号-1</a></p>
-    </div>
+    <a class="colophon-up" href="#top" aria-label="返回顶部" title="返回顶部">
+      <svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-width="1.5" aria-hidden="true">
+        <path d="M8 14V3M3 8l5-5 5 5"/>
+      </svg>
+    </a>
   </div>
 </footer>
-<script src="/assets/js/footer.js?v=20260715-3" defer></script>
-</body>
+<script src="/assets/js/footer.js?v=20261230-sky" defer></script></body>
 
 </html>

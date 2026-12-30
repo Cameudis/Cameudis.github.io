@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: "zh-CN" }}">
+<html data-theme="light" lang="{{ page.lang | default: site.lang | default: "zh-CN" }}">
 
 {%- include head.html -%}
 
-<body class="layout-{{ page.layout | default: 'default' }}">
+<body class="layout-{{ page.layout | default: 'default' }}{% if page.layout == 'diary' %} layout-post{% endif %}" id="top">
 
-  {%- include header.html -%}
-
-  <main class="page-content" aria-label="Content">
-    <div class="wrapper">
-      {{ content }}
-    </div>
-  </main>
-
+  <div class="reading-grid">
+    {%- include header.html -%}
+    <main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        {{ content }}
+      </div>
+    </main>
+  </div>
   {%- include footer.html -%}
+  <script src="{{ '/assets/js/footer.js' | relative_url }}?v={{ site.asset_versions.footer }}" defer></script>
 
   {%- if content contains 'class="hover-note"' -%}
   <script src="{{ "/assets/js/hover-notes.js" | relative_url }}?v={{ site.asset_versions.hover_notes }}" defer></script>
